@@ -4,7 +4,7 @@ An inventory management web application developed using C# and ASP.NET MVC 5.
 
 ## Technologies
 
-- C#.NET
+- C#/.NET
 - ASP.NET MVC 5
 - Entity Framework (Database First)
 - Microsoft SQL Server
@@ -29,7 +29,7 @@ The application follows the ASP.NET MVC architecture, separating Models, Views a
 
 ## Purpose
 
-This project was developed as a practical exercise to strengthen my C#.NET development skills and demonstrate my knowledge of ASP.NET MVC and database-driven web applications.
+This project demonstrates the development of a database-driven web application using C#, ASP.NET MVC 5 and Entity Framework. It covers typical business functionalities such as inventory, customer and sales management.
 
 
 ## Screenshots
