@@ -39,7 +39,6 @@ This project demonstrates the development of a database-driven web application u
 ![Products](Screenshots/ProductList.png)
 
 <br><br>
-<br><br>
 
 ### Add New Product
 ![Products](Screenshots/AddingNewProduct.png)
@@ -49,8 +48,12 @@ This project demonstrates the development of a database-driven web application u
 ### Update Product
 ![Products](Screenshots/UpdateProduct.png)
 
+<br><br>
+
 ### Customer List
 ![Customers](Screenshots/CustomerList.png)
+
+<br><br>
 
 ### Sales Monitor
 ![Sales](Screenshots/SaleMonitor.png)
