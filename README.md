@@ -35,6 +35,7 @@ This project demonstrates the development of a database-driven web application u
 ## Screenshots
 
 ### Product List
+
 ![Products](Screenshots/ProductList.png)
 
 
