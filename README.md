@@ -43,7 +43,9 @@ This project demonstrates the development of a database-driven web application u
 
 ### Add New Product
 ![Products](Screenshots/AddingNewProduct.png)
+
 <br><br>
+
 ### Update Product
 ![Products](Screenshots/UpdateProduct.png)
 
