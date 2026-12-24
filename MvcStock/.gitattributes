@@ -1,0 +1,10 @@
+# Third-party JavaScript libraries
+Scripts/jquery* linguist-vendored
+Scripts/bootstrap* linguist-vendored
+Scripts/modernizr* linguist-vendored
+Scripts/respond* linguist-vendored
+Scripts/umd* linguist-vendored
+
+# Third-party CSS libraries
+Content/bootstrap* linguist-vendored
+Content/site.min.css linguist-vendored
