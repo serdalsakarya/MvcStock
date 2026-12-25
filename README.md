@@ -4,7 +4,8 @@ An inventory management web application developed using C# and ASP.NET MVC 5.
 
 ## Technologies
 
-- C#/.NET
+- C#
+- .NET Framework
 - ASP.NET MVC 5
 - Entity Framework (Database First)
 - Microsoft SQL Server
