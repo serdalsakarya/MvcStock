@@ -34,6 +34,11 @@ This project demonstrates the development of a database-driven web application u
 
 ## Screenshots
 
+### Category List
+![Category List](Screenshots/CategoryList.png)
+
+<br><br>
+
 ### Product List
 
 ![Products](Screenshots/ProductList.png)
